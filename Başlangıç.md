@@ -1,3 +1,4 @@
+Bu projeye katkıda bulunmak için bana mendeburmarul@yaani.com adresinden yazmanız yeterlidir.
 
 ***
 
